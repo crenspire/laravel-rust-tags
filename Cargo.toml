@@ -1,0 +1,22 @@
+[package]
+name = "crenspire-tags"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-tags"
+description = "Tags for any Laravel Rust model: a tags table with types and ordering, a polymorphic taggables table, attach/detach/sync by name, and query scopes."
+keywords = ["laravel", "tags", "tagging", "polymorphic", "model"]
+categories = ["web-programming", "database"]
+readme = "README.md"
+include = ["src/**", "database/**", "build.rs", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_tags"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
