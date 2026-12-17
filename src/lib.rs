@@ -36,7 +36,7 @@
 //! | --- | --- | --- |
 //! | `TAGS_KEY_TYPE` | `int` | Column type of `taggables.taggable_id`: `int`, `uuid`, or `string`. Set it before the first `migrate`. |
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! The package targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![warn(missing_docs)]
